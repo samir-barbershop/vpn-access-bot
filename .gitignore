@@ -1,0 +1,19 @@
+# Секреты и состояние — никогда не коммитить
+config.env
+.env
+*.db
+*.db-journal
+backups/
+peers/
+*.conf
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Служебное
+*.bak
+*.bak-*
+*.log
